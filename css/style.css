@@ -336,4 +336,42 @@ main > section {
 
 
 /* ---------- PART 10: Responsive design ---------- */
-/* @media (max-width: 640px) { ... } */
+@media (max-width: 640px) {
+  .site-header {
+    position: static;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .site-header nav {
+    width: 100%;
+  }
+
+  .nav-list {
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 3rem 1rem;
+  }
+
+  .booking-form {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-form label {
+    grid-column: 1 / -1;
+    text-align: left;
+  }
+
+  .booking-form input,
+  .booking-form textarea,
+  .booking-form button {
+    grid-column: 1 / -1;
+  }
+
+  .menu-table th:nth-child(2),
+  .menu-table td:nth-child(2) {
+    display: none;
+  }
+}
