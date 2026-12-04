@@ -83,12 +83,68 @@ a:active {
 
 
 /* ---------- PART 7 & 9: Header (flexbox + sticky) ---------- */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  padding: 1rem 1.5rem;
+  background-color: var(--brown-dark);
+}
+
+.site-header a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.site-header a:focus-visible {
+  outline-color: var(--gold);
+}
 
 
 /* ---------- PART 6 & 7: Navigation list ---------- */
 
 
 /* ---------- Hero & buttons ---------- */
+.hero {
+  padding: 5rem 1.5rem;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(135deg, var(--brown-dark), var(--brown));
+}
+
+.hero h1,
+.hero .tagline {
+  color: #fff;
+}
+
+.hero h1 {
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+}
+
+.btn,
+.btn:link,
+.btn:visited {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  border: 0;
+  border-radius: var(--radius);
+  color: var(--brown-dark);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: var(--gold);
+}
+
+.btn-primary:hover {
+  color: var(--brown-dark);
+  background-color: hsl(42 86% 58%);
+}
 
 
 /* ---------- Main sections ---------- */
@@ -101,6 +157,8 @@ main > section {
 
 /* ---------- PART 8: Cards (grid) ---------- */
 .card {
+  display: flex;
+  flex-direction: column;
   background-color: #fff;
   padding: 1rem;
   border: 1px solid #e5ded6;
@@ -108,14 +166,102 @@ main > section {
   box-shadow: 0 2px 8px rgb(48 37 31 / 10%);
 }
 
+.card .price {
+  margin-top: auto;
+}
+
 
 /* ---------- PART 5 & 9: Card box model + badge ---------- */
 
 
 /* ---------- PART 6: Menu table ---------- */
+.menu-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.menu-table th,
+.menu-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border: 1px solid #e5ded6;
+}
+
+.menu-table thead th {
+  color: #fff;
+  background-color: var(--brown-dark);
+}
+
+.menu-table tbody tr:nth-child(even) {
+  background-color: #f5eadc;
+}
+
+.menu-table tbody tr:hover {
+  background-color: #f1dfc8;
+}
+
+.menu-table tbody td:first-child {
+  font-weight: 700;
+}
+
+.menu-table th:last-child,
+.menu-table td:last-child {
+  text-align: right;
+}
+
+.menu-table caption {
+  caption-side: bottom;
+  font-style: italic;
+}
 
 
 /* ---------- PART 6: Lists ---------- */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  font-weight: 700;
+}
+
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-list a {
+  display: block;
+  padding: 0.5rem 0.875rem;
+  border-radius: 999px;
+}
+
+.nav-list a:hover {
+  color: var(--brown-dark);
+  background-color: var(--gold);
+}
+
+.event-list {
+  list-style-type: upper-roman;
+}
+
+.event-list li::marker {
+  color: var(--brown);
+  font-weight: 700;
+}
+
+.feature-list {
+  list-style-type: square;
+  list-style-position: inside;
+}
+
+.feature-list li + li {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed #bda895;
+}
 
 
 /* ---------- PART 8: Booking form (grid) ---------- */
