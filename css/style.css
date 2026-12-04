@@ -7,16 +7,73 @@
    ===================================================================== */
 
 /* ---------- PART 4: Custom properties (colours, radius) ---------- */
-/*
 :root {
-   e.g. --brown: #6b3e26; 
-   }
-*/
+  --brown: #6b3e26;
+  --cream: rgb(253 246 236);
+  --gold: hsl(42 86% 63%);
+  --brown-dark: #4a2a1b;
+  --text: #30251f;
+  --radius: 10px;
+}
 
 /* ---------- PART 5: Box model reset ---------- */
-
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--cream);
+}
 
 /* ---------- PART 4: Typography & colour (body, headings, links) ---------- */
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--brown);
+}
+
+h2 {
+  font-size: 2rem;
+  text-align: center;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin: 0.5rem auto 0;
+  background-color: var(--gold);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a:link {
+  color: var(--brown);
+}
+
+a:visited {
+  color: var(--brown-dark);
+}
+
+a:hover {
+  color: var(--brown-dark);
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--brown-dark);
+  outline-offset: 3px;
+}
+
+a:active {
+  color: var(--brown);
+}
 
 
 /* ---------- PART 7 & 9: Header (flexbox + sticky) ---------- */
