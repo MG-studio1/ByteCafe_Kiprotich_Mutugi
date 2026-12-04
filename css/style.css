@@ -156,6 +156,12 @@ main > section {
 
 
 /* ---------- PART 8: Cards (grid) ---------- */
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
 .card {
   display: flex;
   flex-direction: column;
@@ -265,6 +271,48 @@ main > section {
 
 
 /* ---------- PART 8: Booking form (grid) ---------- */
+.booking-form {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background-color: #fff;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgb(48 37 31 / 10%);
+}
+
+.booking-form label {
+  grid-column: 1 / 2;
+  align-self: center;
+  text-align: right;
+}
+
+.booking-form input,
+.booking-form textarea,
+.booking-form button {
+  grid-column: 2 / 3;
+}
+
+.booking-form input,
+.booking-form textarea {
+  width: 100%;
+  padding: 0.65rem;
+  border: 1px solid #bda895;
+  border-radius: var(--radius);
+  font: inherit;
+}
+
+.booking-form input[type="email"] {
+  background-color: var(--cream);
+}
+
+.booking-form input:focus,
+.booking-form textarea:focus {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
 
 
 /* ---------- Footer ---------- */
