@@ -16,6 +16,12 @@
   --radius: 10px;
 }
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 /* ---------- PART 5: Box model reset ---------- */
 body {
   margin: 0;
@@ -86,9 +92,21 @@ a:active {
 
 
 /* ---------- Main sections ---------- */
+main > section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
 
 
 /* ---------- PART 8: Cards (grid) ---------- */
+.card {
+  background-color: #fff;
+  padding: 1rem;
+  border: 1px solid #e5ded6;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgb(48 37 31 / 10%);
+}
 
 
 /* ---------- PART 5 & 9: Card box model + badge ---------- */
